@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/soumyaranjan-dev57/argocd-in-one-shot.git  # Git repo
     targetRevision: main        # Branch to watch
-    path: 05_argocd_features/projects/nginx_app.yml     # Path in repo with manifests
+    path: 05_argocd_features/projects    # Path in repo with manifests
   destination:
     server: https://172.31.41.93:33893   # Target cluster, run `argocd cluster list` to see
     namespace: frontend          # Namespace inside that cluster
